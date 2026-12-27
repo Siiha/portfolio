@@ -1,0 +1,9 @@
+export default function AboutMe() {
+  return (
+    <div>
+      <h2>About Me</h2>
+      <p>Hello, I'm Siina. I am studying ICT engineering at the Turku university of applied sciences. 
+        My competence pathway is Software Development and information systems.</p>
+    </div>
+  )
+}
