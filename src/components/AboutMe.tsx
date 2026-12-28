@@ -6,7 +6,7 @@ export default function AboutMe() {
       <p>Hello,I'm Siina. I am studying ICT engineering at the Turku university of applied sciences. 
         My competence pathway is Software Development and information systems.
         </p>
-      <More href="/aboutMe">More about me</More>
+      <More href="/about">More about me</More>
     </div>
   )
 }
