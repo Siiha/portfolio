@@ -135,6 +135,10 @@ nav {
   border-radius: var(--radius);
   transition: background-color var(--transition), transform var(--transition);
 }
+.moreinfo-box {
+  list-style: none;
+}
+
 
 .btn:hover {
   background-color: var(--accent-hover);
