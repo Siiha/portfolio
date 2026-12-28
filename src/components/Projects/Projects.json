@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {
+      "title": "RSP",
+      "description": "Simple rock scissors paper game",
+      "repository": "https://github.com/siiha/rsp"
+    },
+    {
+      "title": "Portfolio",
+      "description": "My personal portfolio website",
+      "repository": "https://github.com/siiha/portfolio"
+    }
+  ]
+}

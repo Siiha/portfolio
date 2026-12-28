@@ -1,5 +1,6 @@
 import Project from "./Project";
 import More from "../More";
+import projects from "./Projects.json";
 export default function Projects({
   projects,
 }: {
