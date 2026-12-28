@@ -1,4 +1,5 @@
-import Project from "./Project"
+import Project from "./Project";
+import More from "../More";
 export default function Projects({
   projects,
 }: {
@@ -19,6 +20,7 @@ export default function Projects({
           repository={project.repository}
         />
       ))}
+      <More href="https://github.com/siiha?tab=repositories">More Projects</More>
     </div>
   )
 }

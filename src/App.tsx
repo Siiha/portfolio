@@ -9,7 +9,8 @@ function App() {
     <h1>Siina Hakala</h1>
     <AboutMe />
     <FindMeList />
-    <Projects projects={[]} />
+    
+    <Projects projects={[{title: 'RSP', description: 'Simple rock-scissors-paper game. In which no randomness has been used.', repository: 'https://github.com/siiha/RSP'}]} />
     </>
   )
 }
