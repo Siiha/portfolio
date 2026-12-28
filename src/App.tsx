@@ -1,18 +1,18 @@
 
 import './App.css'
-import AboutMe from './components/AboutMe'
-import FindMeList from './components/FindMe'
-import Projects from './components/Projects/Projects'
-function App() {
+import { BrowserRouter as Router, Routes, Route } from 'react-router';
+import Home from './pages/home';
+import About from './pages/AboutMe';
+
+export function App() {
   return (
-    <>
-    <h1>Siina Hakala</h1>
-    <AboutMe />
-    <FindMeList />
-    
-    <Projects projects={[{title: 'RSP', description: 'Simple rock-scissors-paper game. In which no randomness has been used.', repository: 'https://github.com/siiha/RSP'}]} />
-    </>
-  )
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+      </Routes>
+    </Router>
+  );
 }
 
 export default App
