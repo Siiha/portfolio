@@ -8,6 +8,12 @@ export default function About() {
     <p>I am studying ICT engineering at the Turku University of Applied Sciences. My competence pathway is Software Development and information systems.</p>
     <More href="/education">More about my education</More>
     </div>
+    <div>
+    <h2>
+    Hobbies
+    </h2>
+    <p>When I'm not educating, I like to read books, compete in CodeChef programming contests, and play video games.</p>    
+    </div>
     </>
   );
 }
