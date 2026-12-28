@@ -31,7 +31,7 @@ export default function Project({
   }, [repository])
 
   return (
-    <div>
+    <div className="project-card">
       <h3>{title}</h3>
       <p>{description}</p>
       <p>

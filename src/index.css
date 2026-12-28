@@ -7,7 +7,7 @@
   --text-main: #f8fafc;       /* Päätekstin väri */
   --text-muted: #94a3b8;      /* Himmeämpi aputeksti */
   --accent: #38bdf8;          /* Korostusväri (syaani/sininen) */
-  --accent-hover: #0ea5e9;    /* Korostusväri hover-tilassa */
+  --accent-hover: #0a92d1;    /* Korostusväri hover-tilassa */
   --border: #334155;          /* Hienovarainen reunaviiva */
   --radius: 10px;             /* Kulmien pyöristys */
   --transition: 0.25s ease;
@@ -28,6 +28,7 @@ body {
   background-color: var(--bg-main);
   color: var(--text-main);
   line-height: 1.6;
+  text-align: center;
 }
 
 a {
