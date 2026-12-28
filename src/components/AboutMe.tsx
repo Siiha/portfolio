@@ -7,6 +7,7 @@ export default function AboutMe() {
         My competence pathway is Software Development and information systems.
         </p>
       <More href="/about">More about me</More>
+      <More href="/education">More about my education</More>
     </div>
   )
 }
