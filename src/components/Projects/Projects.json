@@ -9,6 +9,12 @@
       "title": "Portfolio",
       "description": "My personal portfolio website",
       "repository": "https://github.com/siiha/portfolio"
+    },
+    {
+      "title": "More Projects",
+      "description": "Check out more of my projects",
+      "repository": "https://github.com/siiha?tab=repositories"
     }
+
   ]
 }

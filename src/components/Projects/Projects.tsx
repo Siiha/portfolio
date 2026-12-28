@@ -14,7 +14,7 @@ export default function Projects() {
           repository={project.repository}
         />
       ))}
-      <More href="https://github.com/siiha?tab=repositories">More Projects</More>
+      
     </div>
   )
 }
