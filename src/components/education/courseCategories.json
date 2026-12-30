@@ -1,0 +1,45 @@
+[
+  {
+    "title": "Software Development & Programming",
+    "courses": [
+      { "name": "Object-Oriented Programming with Java", "credits": 5 },
+      { "name": "Introduction to Programming", "credits": 5 },
+      { "name": "Software Engineering and Modelling", "credits": 5 },
+      { "name": "C - Programming", "credits": 3, "note": "Metropolia UAS" },
+      { "name": "PHP Programming", "credits": 3, "note": "Metropolia UAS" },
+      { "name": "Basics of Git", "credits": 1 },
+      { "name": "Low-Code Software Development Basics", "credits": 5 }
+    ]
+  },
+  {
+    "title": "Web Development (Full-Stack)",
+    "courses": [
+      { "name": "Introduction to Web Development", "credits": 5 },
+      { "name": "Front-End Development", "credits": 5 },
+      { "name": "Back-End Development", "credits": 5 }
+    ]
+  },
+  {
+    "title": "Cloud, Security & Networks",
+    "courses": [
+      { "name": "Internet Networks and Security", "credits": 5 },
+      { "name": "Cloud Services", "credits": 5 },
+      { "name": "Application Security", "credits": 5 }
+    ]
+  },
+  {
+    "title": "Data & Information Systems",
+    "courses": [
+      { "name": "Business Intelligence and Data Analytics", "credits": 5 },
+      { "name": "Business Information and Enterprise Resource Planning Systems", "credits": 5 },
+      { "name": "Databases", "credits": 5 }
+    ]
+  },
+  {
+    "title": "Other Technical Studies",
+    "courses": [
+      { "name": "Robotics", "credits": 3, "note": "LAB UAS" },
+      { "name": "Introduction to Electronics", "credits": 5 }
+    ]
+  }
+]

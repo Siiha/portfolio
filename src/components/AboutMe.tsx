@@ -1,4 +1,4 @@
-import More from "./More"
+import { Link } from "react-router";
 export default function AboutMe() {
   return (
     <div id="about-me" className="hero">
@@ -7,8 +7,8 @@ export default function AboutMe() {
         My competence pathway is Software Development and information systems.
         </p>
       <ul className="moreinfo-box">
-        <li><More href="/about">More about me</More></li>
-        <li><More href="/education">More about my education</More></li>
+        <li><Link to="/about">More about me</Link></li>
+        <li><Link to="/education">More about my education</Link></li>
       </ul>
     </div>
   )
