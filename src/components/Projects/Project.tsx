@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react'
-
+import { useEffect, useState } from 'react';
+import { Link } from 'react-router';
 export default function Project({
   title,
   description,
@@ -31,13 +31,11 @@ export default function Project({
   }, [repository])
 
   return (
+    <Link to={repository} target="_blank" rel="noopener noreferrer">
     <div className="project-card">
       <h3>{title}</h3>
       <p>{description}</p>
       <p>
-        <a href={repository} target="_blank" rel="noopener noreferrer">
-          Repository
-        </a>
       </p>
       {lastUpdated && (
         <p>
@@ -46,5 +44,6 @@ export default function Project({
         </p>
       )}
     </div>
+    </Link>
   )
 }
