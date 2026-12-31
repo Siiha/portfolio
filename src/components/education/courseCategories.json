@@ -3,7 +3,7 @@
     "title": "Software Development & Programming",
     "courses": [
       { "name": "Object-Oriented Programming with Java", "credits": 5 },
-      { "name": "Introduction to Programming", "credits": 5 },
+      { "name": "Introduction to Programming with Python", "credits": 5 },
       { "name": "Software Engineering and Modelling", "credits": 5 },
       { "name": "C - Programming", "credits": 3, "note": "Metropolia UAS" },
       { "name": "PHP Programming", "credits": 3, "note": "Metropolia UAS" },
