@@ -35,8 +35,6 @@ src/
 public/
 ```
 
-Project and education content is stored in JSON files under `src/components/`, making it straightforward to update titles, descriptions, and links.
-
 ## Author
 
 **Siina Hakala**
